@@ -22,7 +22,7 @@ It is used in Organic Chemistry II (CHM 2211) from spring 2027, Organic Chemistr
 
 | Action | Keys |
 | --- | --- |
-| Look around | Click once to capture the mouse, then move it |
+| Look around | Click once to capture the mouse, then move it (or, in Options, hold the right mouse button instead) |
 | Walk | W A S D or the arrow keys |
 | Inspect, pick up, use | Look at it and click, or press E |
 | Lower a fume hood sash one step | Look at it and click, or press E |
@@ -32,6 +32,8 @@ It is used in Organic Chemistry II (CHM 2211) from spring 2027, Organic Chemistr
 | New random inspection | N |
 | Full screen | F or the on-screen button |
 | Free the mouse | Esc |
+| Options: mouse sensitivity, invert, look mode, sound | O or the on-screen button |
+| Mute the fire alarm's sound (the strobe and banner stay on) | M |
 
 Whatever you look at gets a gold outline. Clicking a fume hood sash lowers it one step (fully open, working height, closed), the safe direction, which is what a sash left wide open and the fire alarm call for; R raises it. The waste hood's sliding glass panels slide open and closed with a click, and once a panel is open, a click lifts or closes the red lid on the organic waste funnel.
 
@@ -75,7 +77,7 @@ Every hazard is tied to a rule in the course syllabus or to how the rule is enfo
 
 Seven hazards are hands-on tasks rather than a single click: the used solvent must be carried to the waste hood and poured in properly (slide the sash panel open, lift the funnel lid, pour, close the lid); the needle goes in the sharps container; the broken beaker is swept up with the brush and dustpan and emptied into the broken glass box; a splashed classmate is led to the eyewash or the safety shower (cleared first if blocked) for a timed rinse; a floor spill needs a warning and absorbent from the spill kit; and the hot plate is turned off. Wrong steps (the trash, bare hands, a sink, walking through the spill, pouring on the closed lid) are counted in the report.
 
-**Fire alarm drill.** Once in every inspection, after the second hazard is found, the fire alarm sounds. Students shut down if it is safe, walk to the exit (the door to the left of the stockroom; the stockroom door is a wrong step), and choose the route out using the room's posted Emergency Procedures and Evacuation Plan: left to the North Stairwell, or right to the South Stairwell when smoke blocks the left; never the elevator. In some drills a classmate who uses a wheelchair goes to the Area of Rescue Assistance on the stairwell landing. The drill ends at the assembly point by Parking Lot G.
+**Fire alarm drill.** Once in every inspection, after the second hazard is found, the fire alarm sounds. Classmates stop what they are doing and walk out, a second or so apart: the first pushes the door open into the hallway, they follow the correct route, and the door closer shuts it behind the last one out. They are back at their places after the All Clear. Students shut down if it is safe, walk to the exit (the door to the left of the stockroom; the stockroom door is a wrong step), and choose the route out using the room's posted Emergency Procedures and Evacuation Plan: left to the North Stairwell, or right to the South Stairwell when smoke blocks the left; never the elevator. In some drills a classmate who uses a wheelchair goes to the Area of Rescue Assistance on the stairwell landing. The drill ends at the assembly point by Parking Lot G.
 
 **Safety equipment.** The eyewash, safety shower, fire extinguisher, fire blanket, first-aid kit, spill kit, room power emergency cutoff, gas, air and vacuum shutoff valves, sharps and broken glass containers, waste hood, flammables cabinet with its hazard diamond, emergency procedures flip chart and the doors can all be clicked to learn what they are for.
 
